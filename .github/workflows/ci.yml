@@ -23,6 +23,6 @@ jobs:
           xhs --version
           rednote --help
       - name: Lint
-        run: ruff check src tests
+        run: ruff check src tests skills/rednote-publish/scripts
       - name: Offline regression tests
         run: python -m unittest discover -s tests -v

@@ -8,6 +8,14 @@ Package a video, cover and caption in one folder. Inspect it offline, prepare a 
 
 This unofficial project uses the Chinese Creator Center interface. Online commands require an authorized account and may break when the website changes. The CLI prompts and some JSON keys are in Chinese.
 
+## Install the publishing skill
+
+```bash
+npx skills add wuwangzhang1216/rednote-cli --skill rednote-publish
+```
+
+Choose the video agent you use. Ask it to “Use $rednote-publish to preview my video bundle without uploading.” The [skill](skills/rednote-publish/SKILL.md) runs a pinned CLI wheel through uv and requires a matching preparation record before submission. It needs local access to the video and Chrome. [Installation guide](docs/skill.md) · [Download](https://github.com/wuwangzhang1216/rednote-cli/releases/tag/skill-v1.0.0)
+
 ## Try it offline
 
 On macOS, install Google Chrome and use Python 3.11 or later. The demo generates a three-second test clip locally and deletes it on exit. It never opens Chrome.

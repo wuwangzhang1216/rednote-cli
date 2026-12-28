@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <b>简体中文</b> · <a href="README.en.md">English</a> · <a href="docs/commands.md">命令手册</a> · <a href="docs/agents.md">Agent 接入</a> · <a href="https://github.com/wuwangzhang1216/rednote-cli/releases">Releases</a>
+  <b>简体中文</b> · <a href="README.en.md">English</a> · <a href="docs/skill.md">安装 Skill</a> · <a href="docs/commands.md">命令手册</a> · <a href="docs/agents.md">Agent 接入</a> · <a href="https://github.com/wuwangzhang1216/rednote-cli/releases">Releases</a>
 </p>
 
 # Rednote CLI
@@ -25,6 +25,20 @@ xhs analytics --csv report.csv   # 比较最近两次快照，导出变化
 
 > [!IMPORTANT]
 > 独立社区项目，与小红书官方无隶属关系。在线操作依赖中文网页界面。请只操作获授权的账号，遵守平台规则。只有显式传入 `--submit` 才会点击发布。
+
+## 给视频制作 Agent 安装 Skill
+
+```bash
+npx skills add wuwangzhang1216/rednote-cli --skill rednote-publish
+```
+
+安装后可以直接告诉 Agent：
+
+> 用 $rednote-publish 核对成片、封面和文案，准备到指定小红书账号，仅自己可见，停在提交前。
+
+[安装与授权说明](docs/skill.md) · [查看 SKILL.md](skills/rednote-publish/SKILL.md) · [Skill 下载](https://github.com/wuwangzhang1216/rednote-cli/releases/tag/skill-v1.0.0)
+
+Skill 通过 uv 加载固定版本的 CLI。首次使用需要联网。可按授权完成发布并查询回执，提交前必须有匹配的准备记录。
 
 ## 先跑一次离线预览
 

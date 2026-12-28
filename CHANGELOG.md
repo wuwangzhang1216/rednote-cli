@@ -1,5 +1,9 @@
 # Changelog
 
+## Skill 1.0.0
+
+- Added an installable rednote-publish skill with an isolated CLI 0.1.0 runner, preparation checks and receipt lookup.
+
 ## 0.1.0
 
 - Added video bundle previews, local Chrome profiles and explicit submission controls.

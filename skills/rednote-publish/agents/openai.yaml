@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rednote Publish"
+  short_description: "将成片、封面和文案发布到小红书，核对账号、可见性和发布回执"
+  default_prompt: "用 $rednote-publish 检查视频目录、封面和文案，按我指定的账号和可见性发布到小红书并核对回执。"
