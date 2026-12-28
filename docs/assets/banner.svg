@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="520" viewBox="0 0 1600 520" role="img" aria-labelledby="name desc">
+<title id="name">Rednote CLI</title>
+<desc id="desc">A crimson command prompt suspended above publishing and analytics layers.</desc>
+<defs>
+  <radialGradient id="halo"><stop stop-color="#b01634" stop-opacity=".36"/><stop offset="1" stop-color="#740116" stop-opacity="0"/></radialGradient>
+  <linearGradient id="cap" x1="0" x2=".83" y1=".2" y2="1"><stop stop-color="#ff947d"/><stop offset=".36" stop-color="#ff314f"/><stop offset="1" stop-color="#c20032"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#b6032f"/><stop offset=".44" stop-color="#fd002d"/><stop offset=".51" stop-color="#ff6670"/><stop offset=".58" stop-color="#a90125"/><stop offset="1" stop-color="#590323"/></linearGradient>
+  <linearGradient id="glass" x2=".75" y2="1"><stop stop-color="#b42946" stop-opacity=".67"/><stop offset=".65" stop-color="#41172b"/><stop offset="1" stop-color="#881429"/></linearGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fc5261"/><stop offset=".33" stop-color="#781934"/><stop offset=".57" stop-color="#ffbfaa"/><stop offset=".8" stop-color="#ff384f"/><stop offset="1" stop-color="#962348"/></linearGradient>
+  <pattern id="field" width="40" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a799a3" opacity=".32"/><circle cx="21" cy="13" r="1" fill="#a799a3" opacity=".32"/></pattern>
+  <pattern id="marks" width="16" height="8" patternUnits="userSpaceOnUse"><path d="M1 1v6" stroke="#655967" stroke-width="2"/></pattern>
+  <path id="plate" d="M-200 -23L-44 -111Q0 -136 44 -111L200 -23Q240 0 200 23L44 111Q0 136 -44 111L-200 23Q-240 0 -200 -23Z"/>
+  <path id="side" d="M-220 0v16Q-220 28 -200 39L-44 127Q0 152 44 127L200 39Q220 28 220 16V0Z" fill="url(#edge)"/>
+  <g id="layer"><use xlink:href="#side" opacity=".55"/><use xlink:href="#plate" fill="url(#glass)" stroke="url(#rim)" stroke-width="2"/></g>
+</defs>
+<rect width="1600" height="520" fill="#101015"/>
+<rect x="854" width="746" height="520" fill="url(#field)"/>
+<ellipse cx="1225" cy="285" rx="530" ry="366" fill="url(#halo)"/>
+<g transform="translate(1220 260)">
+ <g fill="none" stroke="#d25869" stroke-width="1" opacity=".34">
+  <path d="M-490 -149L410 359M-467 -288L470 240M-546 171L423 -376M-526 286L425 -250"/>
+  <path d="M-220 -82V97M220 -82V97M0 10V224" stroke-dasharray="4 6"/>
+ </g>
+ <g fill="#ff7569"><path transform="translate(-337 -63)" d="M-6 0H6M0 -6V6" stroke="#ff777f" stroke-width="2"/><path transform="translate(-316 168)" d="M-6 0H6M0 -6V6" stroke="#ff777f" stroke-width="2"/><path transform="translate(307 148)" d="M-6 0H6M0 -6V6" stroke="#ff777f" stroke-width="2"/><path transform="translate(285 -171)" d="M-6 0H6M0 -6V6" stroke="#ff777f" stroke-width="2"/></g>
+ <g transform="translate(0 92)">
+  <use xlink:href="#layer"/>
+  <g stroke="#ff7973" stroke-width="7" stroke-linecap="round">
+   <path opacity="0.4" d="M-65 80l11.88 6.6"/><path opacity="0.445" d="M-51 72l17.28 9.6"/><path opacity="0.49" d="M-37 64l10.260000000000002 5.7"/><path opacity="0.535" d="M-23 56l24.840000000000003 13.799999999999999"/><path opacity="0.5800000000000001" d="M-9 48l32.940000000000005 18.3"/><path opacity="0.625" d="M5 40l19.44 10.799999999999999"/><path opacity="0.67" d="M19 32l26.46 14.7"/><path opacity="0.7150000000000001" d="M33 24l44.82 24.9"/><path opacity="0.76" d="M47 16l35.1 19.5"/><path opacity="0.8049999999999999" d="M61 8l51.300000000000004 28.5"/><path opacity="0.85" d="M75 0l61.56 34.199999999999996"/><path opacity="0.895" d="M89 -8l46.440000000000005 25.8"/>
+  </g>
+ </g>
+ <g transform="translate(0 -3)">
+  <use xlink:href="#layer"/>
+  <g stroke="#ff6572" fill="none" stroke-width="5" stroke-linecap="round"><path d="M-118 10l112 63M-137 22l112 63M-110 51l66 37" opacity=".75"/><path d="M59 51L156 -4M79 62l59 -33"/></g>
+ </g>
+ <g transform="translate(0 -105)">
+  <use xlink:href="#side"/><use xlink:href="#plate" fill="url(#cap)" stroke="#ff8891" stroke-width="2"/>
+  <use xlink:href="#plate" transform="scale(.948)" fill="none" stroke="#ffd2b2" opacity=".4"/>
+  <g transform="matrix(.94 .53 -.94 .53 -3 2)" stroke="#fff7ec" stroke-width="22" stroke-linejoin="round" fill="none"><path d="M-78 -53L-23 0L-78 53M3 52H84"/></g>
+ </g>
+</g>
+<rect x="93" y="81" width="16" height="16" rx="4" fill="#ff4059"/>
+<text x="128" y="97" font-family="Menlo,monospace" font-size="21" fill="#e1dce3" letter-spacing="3">XIAOHONGSHU  /  CREATOR TOOLS</text>
+<text x="82" y="259" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" letter-spacing="-7" font-size="135" fill="#fff9ef">Rednote<tspan fill="#ff435a" dx="30">CLI</tspan></text>
+<text x="94" y="332" font-family="Helvetica Neue,Arial,sans-serif" font-size="39" letter-spacing="-.65" fill="#c9c6cb">Video publishing &amp; analytics for the terminal.</text>
+<g font-family="Menlo,monospace" font-size="23"><text x="94" y="430" fill="#ff6275">$</text><text x="130" y="430" fill="#f4e8e7">xhs publish <tspan fill="#9e9ca8">--bundle</tspan> ./video</text><path stroke="#ff425e" stroke-width="12" d="M540 411v24"/></g>
+<rect x="1455" y="472" width="98" height="8" fill="url(#marks)"/>
+</svg>
